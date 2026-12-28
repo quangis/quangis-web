@@ -170,6 +170,7 @@ STATIC_URL = 'static/'
 # [SC][TODO] For the production server, uncomment this variable and 
 # set to an absolute path of folder containing all aggregated static files!!!!
 # STATIC_ROOT = "allStatics/"
+STATIC_ROOT = os.environ.get("STATIC_ROOT")
 
 # Default primary key field type
 # https://docs.djangoproject.com/en/4.0/ref/settings/#default-auto-field

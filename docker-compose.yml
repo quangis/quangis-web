@@ -17,6 +17,7 @@ services:
   geo-question-parser:
     build: ../geo-question-parser
     environment:
+      SELF_IP: "0.0.0.0"
       INST_COUNT: 7
       FRONT_PORT: 5570
     ports:
@@ -31,9 +32,9 @@ services:
       TDB_PASS: test
       QPARSE_IP: geo-question-parser
       QPARSE_PORT: 5570
-      QPARSE_WAIT: 60000
+      QPARSE_WAIT: 6000
     ports: 
-      - "8001:8001"
+      - "8081:80"
 
 volumes:
   fuseki-data:
